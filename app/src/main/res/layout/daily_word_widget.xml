@@ -1,0 +1,44 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#17365D">
+    <TextView
+        android:id="@+id/widget_label"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="TODAY'S JAPANESE"
+        android:textColor="#C7D8F0"
+        android:textSize="12sp" />
+    <TextView
+        android:id="@+id/widget_word"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="水"
+        android:textColor="#FFFFFF"
+        android:textSize="34sp"
+        android:textStyle="bold" />
+    <TextView
+        android:id="@+id/widget_reading"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="みず · mizu"
+        android:textColor="#E5ECF7"
+        android:textSize="15sp" />
+    <TextView
+        android:id="@+id/widget_meaning"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Tap Reveal to see the meaning"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp" />
+    <Button
+        android:id="@+id/widget_flip"
+        android:layout_width="wrap_content"
+        android:layout_height="40dp"
+        android:text="Reveal" />
+</LinearLayout>
